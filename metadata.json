@@ -1,0 +1,7 @@
+{
+  "name": "Digital Guest Guide - Sales Demo",
+  "description": "A professional digital concierge and welcome guide demo for vacation rentals and hotels. Showcases local tips, house rules, and seamless guest communication.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
